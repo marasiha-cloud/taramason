@@ -1,0 +1,7 @@
+flask==3.0.3
+gunicorn==22.0.0
+numpy==1.26.4
+pandas==2.2.2
+requests==2.32.3
+tradingview-screener==2.5.0
+tvdatafeed==2.1.0
